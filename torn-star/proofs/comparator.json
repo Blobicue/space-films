@@ -1,0 +1,24 @@
+{
+  "challenge_module": "TornLaws",
+  "solution_module": "Torn",
+  "theorem_names": [
+    "Torn.keeps_turning",
+    "Torn.keeps_energy",
+    "Torn.taken",
+    "Torn.nearest",
+    "Torn.too_close",
+    "Torn.seen_to_be_torn",
+    "Torn.half_stays",
+    "Torn.spread",
+    "Torn.comes_back",
+    "Torn.goes_by",
+    "Torn.fades",
+    "Torn.fades_at_once",
+    "Torn.after_twice"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

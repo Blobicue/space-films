@@ -22,6 +22,14 @@ Two black holes circle each other and become one. The rising tone is the waves t
 
 [About it](two-holes) · [Film, 28 MB](two-holes/two-become-one-1080p.mp4?raw=true) · [The proofs](two-holes/proofs)
 
+## [A star torn apart](torn-star)
+
+[![A black hole with a glowing blue-white stream of gas that comes in from the right, bends round it and is torn into wisps](torn-star/still.jpg)](torn-star)
+
+A star comes too near to a black hole, is drawn out into a stream, and half of it comes back to wrap round the hole.
+
+[About it](torn-star) · [Film, 60 MB](torn-star/torn-star-1080p.mp4?raw=true) · [The proofs](torn-star/proofs)
+
 ## Use them
 
 The proofs are under the [MIT licence](LICENSE). The films, pictures and texts are under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/): use them as you like, and name Blobicue.

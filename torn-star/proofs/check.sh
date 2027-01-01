@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# Checks everything that this package claims. It needs elan (https://github.com/leanprover/elan), some gigabytes for Mathlib, and for the last step Linux with bubblewrap.
+set -euo pipefail
+cd "$(dirname "$0")"
+lake exe cache get
+lake build
+lake env lean Axioms.lean
+# That the proofs prove word for word what TornLaws.lean says, and that four other checkers than Lean's own find no fault in them.
+lake comparator --paranoid
