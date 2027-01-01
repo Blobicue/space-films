@@ -60,10 +60,29 @@ The program and its tests are not part of this record.
 
 ## Credits
 
-- Stars: D. Hoffleit and W. H. Warren Jr., The Bright Star Catalogue, 5th revised edition, 1991.
-- The physics is that of R. P. Kerr, B. Carter, J. M. Bardeen, W. H. Press, S. A. Teukolsky, K. S. Thorne and others. `README.md` in the proofs says what is whose.
-- Proofs: Lean 4 and [Mathlib](https://github.com/leanprover-community/mathlib4), by its community, which the proofs build on and do not contain. That claims are kept in a file apart and held to the proofs by Lean's comparator is a way of working seen in [constantterm/gln](https://github.com/constantterm/gln). Nothing of its code is used.
-- The words in the film are set in Instrument Serif (SIL Open Font License).
+None of the people named here had a part in this, or has looked at it.
+
+**Used in the film**
+
+- **The space round the hole.** R. P. Kerr, [Gravitational Field of a Spinning Mass as an Example of Algebraically Special Metrics](https://doi.org/10.1103/PhysRevLett.11.237), 1963. How light and falling things go in it: B. Carter, [Global Structure of the Kerr Family of Gravitational Fields](https://doi.org/10.1103/PhysRev.174.1559), 1968.
+- **The edge of the dark.** J. M. Bardeen, [Timelike and null geodesics in the Kerr metric](https://ui.adsabs.harvard.edu/abs/1973blho.conf..215B/abstract), 1973, and for who stands still beside a hole J. L. Synge, [The Escape of Photons from Gravitationally Intense Stars](https://doi.org/10.1093/mnras/131.3.463), 1966. How a view changes for who moves: A. Einstein, [Zur Elektrodynamik bewegter Körper](https://doi.org/10.1002/andp.19053221004), 1905.
+- **The gas.** How near it can circle: J. M. Bardeen, W. H. Press and S. A. Teukolsky, [Rotating Black Holes](https://doi.org/10.1086/151796), 1972. How hot it is: D. N. Page and K. S. Thorne, [Disk-Accretion onto a Black Hole](https://doi.org/10.1086/152990), 1974. How its light is shifted: J.-P. Luminet, [Image of a spherical black hole with thin accretion disk](https://www.semanticscholar.org/paper/Image-of-a-spherical-black-hole-with-thin-accretion-Luminet/f7620b57e0446b24b0fb149ff7eef929237c7c2d), 1979.
+- **How fast the hole can spin.** K. S. Thorne, [Disk-Accretion onto a Black Hole. II. Evolution of the Hole](https://doi.org/10.1086/152991), 1974.
+- **The stars.** D. Hoffleit and W. H. Warren Jr., [The Bright Star Catalogue, 5th revised edition](http://ui.adsabs.harvard.edu/abs/1995yCat.5050....0H/abstract), 1991, for where the bright stars are, how bright and how hot. Read from [the file that brettonw made of it](https://github.com/brettonw/YaleBrightStarCatalog) (MIT licence). How our galaxy lies among them: [The Hipparcos and Tycho Catalogues](https://www.cosmos.esa.int/web/hipparcos/catalogues), ESA, 1997.
+- **Colours and light.** How the eye sees the light of something hot: C. Wyman, P.-P. Sloan and P. Shirley, [Simple Analytic Approximations to the CIE XYZ Color Matching Functions](https://jcgt.org/published/0002/02/01/paper.pdf), 2013. How bright light spreads in the eye: J. Jimenez, [Next Generation Post Processing in Call of Duty: Advanced Warfare](https://www.iryoku.com/next-generation-post-processing-in-call-of-duty-advanced-warfare/), 2014.
+- **Pieces of program.** D. Hoskins, [Hash without Sine](https://www.shadertoy.com/view/4djSRW) (MIT licence), which scatters the made-up stars. S. L. Moshier, [Cephes](https://www.netlib.org/cephes/), for an exact angle.
+- **The words** are set in [Instrument Serif](https://github.com/Instrument/instrument-serif), by the Instrument Serif Project Authors (SIL Open Font License).
+- **The sound** is made from the same formulas as the picture. No recording and nobody else's music is in it.
+
+**Used in the proofs**
+
+- **The law for the rings.** S. Chowdhury, [Uniform Strong-Deflection Lensing in Near-Extremal Kerr](https://arxiv.org/abs/2610.02900), 2026, and V. González-Moya, A. Övgün and J. Saavedra, [Photon-Return and Polar-Focusing Crossovers near Extremal Kerr](https://arxiv.org/abs/2610.21848), 2026. The formula is theirs.
+- Whose the rest of the mathematics is stands, with links, in [the README of the proofs](proofs/README.md#whose-it-is).
+- **The proofs.** [Lean 4](https://github.com/leanprover/lean4) and [Mathlib](https://github.com/leanprover-community/mathlib4), by its community, which the proofs build on and do not contain. Checked again by [lean4lean](https://github.com/digama0/lean4lean) (M. Carneiro), [nanoda](https://github.com/ammkrn/nanoda_lib) (ammkrn), [con-leche](https://github.com/leanprover/con-leche) and [con-ron](https://github.com/leanprover/con-ron) (both from the Lean FRO).
+
+**A way of working, with nothing of its code**
+
+- That claims are kept in a file apart and held to the proofs by Lean's comparator is a way of working seen in [constantterm/gln](https://github.com/constantterm/gln).
 
 ## Licences
 

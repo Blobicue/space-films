@@ -59,10 +59,30 @@ The program and its tests are not part of this record.
 
 ## Credits
 
-- What such a pair looks like was first shown in full by [Bohn and others (2014)](https://arxiv.org/abs/1410.7775), through a true simulation.
-- The space is that of [Combi and Ressler (2024)](https://arxiv.org/abs/2403.13308). The way the two go is from Boyle and others (2007), [McWilliams (2019)](https://arxiv.org/abs/1810.00040) and Buonanno and Damour (1999). The one that is left is from Barausse, Morozova and Rezzolla (2012), Berti and Volonteri (2008), and Berti, Cardoso and Will.
-- Stars: D. Hoffleit and W. H. Warren Jr., The Bright Star Catalogue, 5th revised edition, 1991.
-- Proofs: Lean 4 and [Mathlib](https://github.com/leanprover-community/mathlib4), by its community, which the proofs build on and do not contain. That claims are kept in a file apart and held to the proofs by Lean's comparator is a way of working seen in [constantterm/gln](https://github.com/constantterm/gln). Nothing of its code is used.
+None of the people named here had a part in this, or has looked at it.
+
+**Used in the film**
+
+- **The space that light goes through.** L. Combi and S. M. Ressler, [A binary black hole metric approximation from inspiral to merger](https://arxiv.org/abs/2403.13308), 2024. Each hole by itself: R. P. Kerr, [Gravitational Field of a Spinning Mass as an Example of Algebraically Special Metrics](https://doi.org/10.1103/PhysRevLett.11.237), 1963, and R. P. Kerr and A. Schild, [A new class of vacuum solutions of the Einstein field equations](https://doi.org/10.1007/s10714-009-0857-z), 1965.
+- **How the two come closer.** M. Boyle and others, [High-accuracy comparison of numerical relativity simulations with post-Newtonian expansions](https://arxiv.org/abs/0710.0158), 2007. How fast they circle: A. Buonanno and T. Damour, [Effective one-body approach to general relativistic two-body dynamics](https://arxiv.org/abs/gr-qc/9811091), 1999, and its next order by T. Damour, P. Jaranowski and G. Schäfer, [On the determination of the last stable orbit for circular general relativistic binaries at the third post-Newtonian approximation](https://arxiv.org/abs/gr-qc/0005034), 2000.
+- **How they become one.** S. T. McWilliams, [Analytical Black-Hole Binary Merger Waveforms](https://arxiv.org/abs/1810.00040), 2019.
+- **The one that is left.** How heavy it is: E. Barausse, V. Morozova and L. Rezzolla, [On the mass radiated by coalescing black-hole binaries](https://arxiv.org/abs/1206.3803), 2012. How fast it spins: E. Berti and M. Volonteri, [Cosmological black hole spin evolution by mergers and accretion](https://arxiv.org/abs/0802.0025), 2008. The tone it rings with: E. Berti, V. Cardoso and C. M. Will, [On gravitational-wave spectroscopy of massive black holes with the space interferometer LISA](https://arxiv.org/abs/gr-qc/0512160), 2006.
+- **The sound** is made from the same formulas as the picture, and its second tone from L. Blanchet, [Post-Newtonian Theory for Gravitational Waves](https://arxiv.org/abs/1310.1528), 2014. No recording is in it.
+- **The stars.** D. Hoffleit and W. H. Warren Jr., [The Bright Star Catalogue, 5th revised edition](http://ui.adsabs.harvard.edu/abs/1995yCat.5050....0H/abstract), 1991, for where the bright stars are, how bright and how hot. Read from [the file that brettonw made of it](https://github.com/brettonw/YaleBrightStarCatalog) (MIT licence). How our galaxy lies among them: [The Hipparcos and Tycho Catalogues](https://www.cosmos.esa.int/web/hipparcos/catalogues), ESA, 1997.
+- **Colours and light.** How the eye sees the light of something hot: C. Wyman, P.-P. Sloan and P. Shirley, [Simple Analytic Approximations to the CIE XYZ Color Matching Functions](https://jcgt.org/published/0002/02/01/paper.pdf), 2013. How bright light spreads in the eye: J. Jimenez, [Next Generation Post Processing in Call of Duty: Advanced Warfare](https://www.iryoku.com/next-generation-post-processing-in-call-of-duty-advanced-warfare/), 2014.
+- **A piece of program.** D. Hoskins, [Hash without Sine](https://www.shadertoy.com/view/4djSRW) (MIT licence), which scatters the made-up stars.
+- **The words** are set in [DejaVu Sans Mono](https://dejavu-fonts.github.io/).
+
+**Used in the proofs**
+
+- **How long the two have left.** P. C. Peters, [Gravitational Radiation and the Motion of Two Point Masses](https://doi.org/10.1103/PhysRev.136.B1224), 1964. It rests on A. Einstein, [Über Gravitationswellen](https://doi.org/10.1002/3527608958.ch12), 1918.
+- **The most they can give away.** S. W. Hawking, [Gravitational Radiation from Colliding Black Holes](https://doi.org/10.1103/PhysRevLett.26.1344), 1971.
+- **The proofs.** [Lean 4](https://github.com/leanprover/lean4) and [Mathlib](https://github.com/leanprover-community/mathlib4), by its community, which the proofs build on and do not contain. Checked again by [lean4lean](https://github.com/digama0/lean4lean) (M. Carneiro), [nanoda](https://github.com/ammkrn/nanoda_lib) (ammkrn), [con-leche](https://github.com/leanprover/con-leche) and [con-ron](https://github.com/leanprover/con-ron) (both from the Lean FRO).
+
+**Only examples, with nothing of them in here**
+
+- What such a pair looks like was first shown in full by A. Bohn and others, [What does a binary black hole merger look like?](https://arxiv.org/abs/1410.7775), 2014, through a true simulation.
+- That claims are kept in a file apart and held to the proofs by Lean's comparator is a way of working seen in [constantterm/gln](https://github.com/constantterm/gln).
 
 ## Licences
 
