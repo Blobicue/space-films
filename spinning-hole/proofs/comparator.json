@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "BlackHole.Rate",
+  "theorem_names": [
+    "BlackHole.Between.as_in_the_papers",
+    "BlackHole.Between.how_fast"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

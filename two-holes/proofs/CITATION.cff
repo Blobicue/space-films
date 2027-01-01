@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the record that this came with."
+type: software
+title: "Two become one: a film of two merging black holes, with its proofs in Lean 4"
+version: "1.0.0"
+date-released: 2027-01-01
+license: MIT
+authors:
+  - alias: "Blobicue"
+    orcid: https://orcid.org/0009-0004-2597-8942

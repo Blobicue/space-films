@@ -1,0 +1,19 @@
+name = "proofs"
+defaultTargets = ["BlackHole", "Challenge"]
+
+# A proof with a gap in it (`sorry`) is a mistake here, and not only a warning.
+[leanOptions]
+warningAsError = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0"
+
+[[lean_lib]]
+name = "BlackHole"
+
+[[lean_lib]]
+name = "Challenge"
+# What is claimed, without its proofs: there each is a gap, and has to be.
+leanOptions = { warningAsError = false }

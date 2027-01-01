@@ -1,0 +1,24 @@
+{
+  "challenge_module": "PairLaws",
+  "solution_module": "Pair",
+  "theorem_names": [
+    "Pair.closes",
+    "Pair.time_left",
+    "Pair.there_is",
+    "Pair.rises",
+    "Pair.angle_left",
+    "Pair.one_mass",
+    "Pair.twice",
+    "Pair.left_at_least",
+    "Pair.most_given",
+    "Pair.most_of_any",
+    "Pair.way_right",
+    "Pair.one_at_last",
+    "Pair.between"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
