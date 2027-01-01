@@ -12,7 +12,7 @@ By [Blobicue](https://orcid.org/0009-0004-2597-8942) (ORCID 0009-0004-2597-8942)
 
 A dive to the edge of a black hole that spins nearly as fast as it can, where space itself is dragged round.
 
-[About it](spinning-hole) · [Film in 4K](https://github.com/Blobicue/space-films/releases/download/spinning-hole-1.0.0/nothing-stands-still-4k.mp4) · [Film in 1080p](https://github.com/Blobicue/space-films/releases/download/spinning-hole-1.0.0/nothing-stands-still-1080p.mp4) · [The proofs](spinning-hole/proofs)
+[About it](spinning-hole) · [Film, 62 MB](spinning-hole/nothing-stands-still-1080p.mp4?raw=true) · [The proofs](spinning-hole/proofs)
 
 ## [Two become one](two-holes)
 
@@ -20,7 +20,7 @@ A dive to the edge of a black hole that spins nearly as fast as it can, where sp
 
 Two black holes circle each other and become one. The rising tone is the waves they shake out of space.
 
-[About it](two-holes) · [Film in 4K](https://github.com/Blobicue/space-films/releases/download/two-holes-1.0.0/two-become-one-4k.mp4) · [Film in 1080p](https://github.com/Blobicue/space-films/releases/download/two-holes-1.0.0/two-become-one-1080p.mp4) · [The proofs](two-holes/proofs)
+[About it](two-holes) · [Film, 28 MB](two-holes/two-become-one-1080p.mp4?raw=true) · [The proofs](two-holes/proofs)
 
 ## Use them
 

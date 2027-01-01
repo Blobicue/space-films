@@ -2,7 +2,7 @@
 
 ![Two black holes before the Milky Way, its light drawn into thin rings round each](still.jpg)
 
-[Film in 4K](https://github.com/Blobicue/space-films/releases/download/two-holes-1.0.0/two-become-one-4k.mp4) · [Film in 1080p](https://github.com/Blobicue/space-films/releases/download/two-holes-1.0.0/two-become-one-1080p.mp4) · [The proofs](proofs)
+[Film, 28 MB](two-become-one-1080p.mp4?raw=true) · [The proofs](proofs)
 
 By [Blobicue](https://orcid.org/0009-0004-2597-8942), 1 January 2027.
 
@@ -20,9 +20,8 @@ The film, the program that drew it, the proofs and this text were largely writte
 
 ## What is in it
 
-- [`two-become-one-4k.mp4`](https://github.com/Blobicue/space-films/releases/download/two-holes-1.0.0/two-become-one-4k.mp4) and [`two-become-one-1080p.mp4`](https://github.com/Blobicue/space-films/releases/download/two-holes-1.0.0/two-become-one-1080p.mp4): the film, 60 frames a second, with sound.
-- [`two-holes-proofs.zip`](https://github.com/Blobicue/space-films/releases/download/two-holes-1.0.0/two-holes-proofs.zip): the proofs, as a project that builds by itself. `PairLaws.lean` in it is the one file to read: it says all that is claimed, and nothing of the proofs.
-- [`SHA256SUMS`](https://github.com/Blobicue/space-films/releases/download/two-holes-1.0.0/SHA256SUMS): to check that the files are whole.
+- [`two-become-one-1080p.mp4`](two-become-one-1080p.mp4?raw=true): the film, 1920 by 1080, 60 frames a second, with sound.
+- [`proofs`](proofs): the proofs, as a project that builds by itself. `PairLaws.lean` in it is the one file to read: it says all that is claimed, and nothing of the proofs.
 
 ## How near to the truth the film is
 

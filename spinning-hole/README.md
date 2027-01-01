@@ -2,7 +2,7 @@
 
 ![Beside a spinning black hole, seen from close by: gas drawn out into bright rings round the dark, and one small lantern in front of it](still.jpg)
 
-[Film in 4K](https://github.com/Blobicue/space-films/releases/download/spinning-hole-1.0.0/nothing-stands-still-4k.mp4) · [Film in 1080p](https://github.com/Blobicue/space-films/releases/download/spinning-hole-1.0.0/nothing-stands-still-1080p.mp4) · [The proofs](proofs)
+[Film, 62 MB](nothing-stands-still-1080p.mp4?raw=true) · [The proofs](proofs)
 
 By [Blobicue](https://orcid.org/0009-0004-2597-8942), 1 January 2027.
 
@@ -22,9 +22,8 @@ The film, the program that drew it, the proofs and this text were largely writte
 
 ## What is in it
 
-- [`nothing-stands-still-4k.mp4`](https://github.com/Blobicue/space-films/releases/download/spinning-hole-1.0.0/nothing-stands-still-4k.mp4) and [`nothing-stands-still-1080p.mp4`](https://github.com/Blobicue/space-films/releases/download/spinning-hole-1.0.0/nothing-stands-still-1080p.mp4): the film, 60 frames a second, with sound.
-- [`spinning-hole-proofs.zip`](https://github.com/Blobicue/space-films/releases/download/spinning-hole-1.0.0/spinning-hole-proofs.zip): the proofs, as a project that builds by itself. `Challenge.lean` in it is the short file that says what is claimed of the ring law, and nothing of the proofs.
-- [`SHA256SUMS`](https://github.com/Blobicue/space-films/releases/download/spinning-hole-1.0.0/SHA256SUMS): to check that the files are whole.
+- [`nothing-stands-still-1080p.mp4`](nothing-stands-still-1080p.mp4?raw=true): the film, 1920 by 1080, 60 frames a second, with sound.
+- [`proofs`](proofs): the proofs, as a project that builds by itself. `Challenge.lean` in it is the short file that says what is claimed of the ring law, and nothing of the proofs.
 
 ## What is proved
 
