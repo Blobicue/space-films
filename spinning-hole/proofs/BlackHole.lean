@@ -23,4 +23,10 @@ import BlackHole.Between
 import BlackHole.Alike
 import BlackHole.Law
 import BlackHole.Rate
+import BlackHole.Twin
+import BlackHole.Slope
+import BlackHole.Parts
+import BlackHole.Ends
+import BlackHole.Legs
+import BlackHole.Next
 import BlackHole.Struggle

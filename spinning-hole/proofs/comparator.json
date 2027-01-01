@@ -1,9 +1,11 @@
 {
   "challenge_module": "Challenge",
-  "solution_module": "BlackHole.Rate",
+  "solution_module": "BlackHole.Next",
   "theorem_names": [
     "BlackHole.Between.as_in_the_papers",
-    "BlackHole.Between.how_fast"
+    "BlackHole.Between.how_fast",
+    "BlackHole.Between.far_away",
+    "BlackHole.Between.next_term"
   ],
   "permitted_axioms": [
     "propext",

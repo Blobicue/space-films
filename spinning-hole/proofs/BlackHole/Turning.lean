@@ -30,6 +30,11 @@ noncomputable def passing (a m : ℝ) : ℝ := a + 1 / (m * (a * m + √(1 - m +
 /-- The angle that light turns by from where it turns back, at `m`, to `us`, with `u` as `m - y²`. -/
 noncomputable def round_leg (a us m : ℝ) : ℝ := ∫ y in (0 : ℝ)..√(m - us), 2 * y * goes_round a (passing a m) (m - y ^ 2) / √(depth a (passing a m) (m - y ^ 2))
 
+/-- What a place has of its own in the angle, with the weight of the hole as 1 and `x` for one over how far out it is: `0` for far away. It is for `Next.lean`, and stands
+here as `Challenge.lean` has all definitions in one place: only then are they the same to the last hidden part. -/
+noncomputable def Between.place (x : ℝ) : ℝ :=
+  8 * √3 / 9 + 4 * √3 / 9 * (log (72 * (1 - x)) / 2 - 1 / 2 - log (√3 + √(1 + 2 * x)) + √3 / (√3 + √(1 + 2 * x))) - 2 * √3 / (3 * (1 - x))
+
 /-- What is under the root, `U`, and what is above it, `g`, on the way from where light turns back, `z` before the top, to `w` further out. -/
 structure Close (U g : ℝ → ℝ → ℝ) (T κ g₀ C l z₁ : ℝ) : Prop where
   z_pos : 0 < z₁

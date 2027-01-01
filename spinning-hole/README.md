@@ -12,7 +12,7 @@ A film of 77 seconds from beside a black hole that spins at up to 99.8 % of the 
 
 **What this says.** When a black hole spins, it drags space round with it. Close to it nothing can hold its place, whatever engine it has. The film shows what somebody there would see, worked out from Einstein's theory as it stands in textbooks. The proofs are the mathematics behind such statements, written so that a computer program can check every step, as one checks a sum and not an opinion.
 
-**What is special.** Light can circle such a hole many times, so the same thing is seen again and again in ever thinner rings. In 2026 others found a short formula for how thin those rings get when the hole spins nearly as fast as it can. They tried it out with numbers. Here is a proof that it holds, with a limit on how far off it can be.
+**What is special.** Light can circle such a hole many times, so the same thing is seen again and again in ever thinner rings. In 2026 others found a short formula for how thin those rings get when the hole spins nearly as fast as it can. They tried it out with numbers. Here is a proof that it holds, with a limit on how far off it can be. One of them also gave a finer second part of it, which comes nearer to the truth. That is proved here too, with a limit of its own.
 
 **What it does not say.** It is no new law of nature, and no discovery about a real black hole. It does not say that the film is right in every detail: part of it is made up, and listed below. It does not say that experts have looked at it, as none have.
 
@@ -23,7 +23,7 @@ The film, the program that drew it, the proofs and this text were largely writte
 ## What is in it
 
 - [`nothing-stands-still-1080p.mp4`](nothing-stands-still-1080p.mp4?raw=true): the film, 1920 by 1080, 60 frames a second, with sound.
-- [`proofs`](proofs): the proofs, as a project that builds by itself. `Challenge.lean` in it is the short file that says what is claimed of the ring law, and nothing of the proofs.
+- [`proofs`](proofs): the proofs, as a project that builds by itself. `Challenge.lean` in it is the short file that says what is claimed of the ring law and its second term, and nothing of the proofs.
 
 ## What is proved
 
@@ -36,7 +36,9 @@ For the formulas, not for the program that draws the film:
 - Each thing is seen again and again, in rings that close in on the edge of the dark, and how fast those thin out, for light in the plane of the gas and out of it.
 - One law for the rings of a hole that spins nearly as fast as one can, for light in the plane of its gas that goes with the hole.
 
-All of these are known physics, proved here again so that a machine could check them. The last is a known formula too. It is from S. Chowdhury ([arXiv:2610.02900](https://arxiv.org/abs/2610.02900)) and from González-Moya, Övgün and Saavedra ([arXiv:2610.21848](https://arxiv.org/abs/2610.21848)), who found it by matching two approximations and tried it out in numbers. Here is the first proof of it that we could find, with a proven limit on its error. That limit is crude: by numbers that were tried out, the true error is far smaller. There may be earlier proofs that we did not find.
+- The second term of that law, and how much is left after it.
+
+All of these are known physics, proved here again so that a machine could check them. The law for the rings is a known formula too. It is from S. Chowdhury ([arXiv:2610.02900](https://arxiv.org/abs/2610.02900)) and from González-Moya, Övgün and Saavedra ([arXiv:2610.21848](https://arxiv.org/abs/2610.21848)), who found it by matching two approximations and tried it out in numbers. Here is the first proof of it that we could find, with a proven limit on its error. The second term is Chowdhury's alone (equation 65 there, for light from far away to far away). Here it is proved for light between any two places that are not too near the hole, also with a limit on what is left, and no earlier proof of it was found either. What is left gets smaller and smaller as the hole nears the fastest spin and the light passes nearer to the edge of the dark, but that is not shown for rings so late that the light has gone round an enormous number of times. Both limits are crude: by numbers that were tried out, the true error is far smaller. There may be earlier proofs that we did not find.
 
 Taken for granted are the metrics of Schwarzschild and Kerr as they stand in the books, and that light and matter follow their straightest ways. That Einstein's equations lead to these metrics is not proved here.
 
@@ -76,7 +78,7 @@ None of the people named here had a part in this, or has looked at it.
 
 **Used in the proofs**
 
-- **The law for the rings.** S. Chowdhury, [Uniform Strong-Deflection Lensing in Near-Extremal Kerr](https://arxiv.org/abs/2610.02900), 2026, and V. González-Moya, A. Övgün and J. Saavedra, [Photon-Return and Polar-Focusing Crossovers near Extremal Kerr](https://arxiv.org/abs/2610.21848), 2026. The formula is theirs.
+- **The law for the rings.** S. Chowdhury, [Uniform Strong-Deflection Lensing in Near-Extremal Kerr](https://arxiv.org/abs/2610.02900), 2026, and V. González-Moya, A. Övgün and J. Saavedra, [Photon-Return and Polar-Focusing Crossovers near Extremal Kerr](https://arxiv.org/abs/2610.21848), 2026. The formula is theirs, and its second term is Chowdhury's.
 - Whose the rest of the mathematics is stands, with links, in [the README of the proofs](proofs/README.md#whose-it-is).
 - **The proofs.** [Lean 4](https://github.com/leanprover/lean4) and [Mathlib](https://github.com/leanprover-community/mathlib4), by its community, which the proofs build on and do not contain. Checked again by [lean4lean](https://github.com/digama0/lean4lean) (M. Carneiro), [nanoda](https://github.com/ammkrn/nanoda_lib) (ammkrn), [con-leche](https://github.com/leanprover/con-leche) and [con-ron](https://github.com/leanprover/con-ron) (both from the Lean FRO).
 

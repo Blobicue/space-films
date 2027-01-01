@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the record that this came with."
 type: software
 title: "Nothing here stands still: a film beside a spinning black hole, with its proofs in Lean 4"
-version: "1.0.0"
+version: "1.1.0"
 date-released: 2027-01-01
 license: MIT
 authors:
